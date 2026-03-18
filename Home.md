@@ -13,7 +13,6 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 ### Editor de Vendas (`UiEditorVendas`)
 * [[Antes de Gravar|UiEditorVendas___AntesDeGravar]]
 * [[Validação de Linha|UiEditorVendas___ValidaLinha]]
-* [[Artigo Identificado|UiEditorVendas___ArtigoIdentificado]]
 * [[Tecla Pressionada|UiEditorVendas___TeclaPressionada]]
 
 ### Editor de Pedidos (`UiEditorStpPedidos`)
