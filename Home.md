@@ -30,23 +30,6 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 * [[Antes de Criar|UiFichaStpObjectos___AntesDeCriar]]
 * [[Depois de Gravar|UiFichaStpObjectos___DepoisDeGravar]]
 
-### Ficha de Artigos (`UiFichaArtigos`)
-* [[Antes de Criar|UiFichaArtigos___AntesDeCriar]]
-* [[Antes de Gravar|UiFichaArtigos___AntesDeGravar]]
-* [[Tecla Pressionada (F3)|UiFichaArtigos___TeclaPressionada]]
-
-### Documentos Internos (`UiEditorInternos`)
-* [[Antes de Gravar|UiEditorInternos___AntesDeGravar]]
-* [[Validação de Linha|UiEditorInternos___ValidaLinha]]
-
-### Editor de Compras (`UiEditorCompras`)
-* [[Antes de Gravar|UiEditorCompras___AntesDeGravar]]
-* [[Depois de Gravar|UiEditorCompras___DepoisDeGravar]]
-* [[Validação de Linha|UiEditorCompras___ValidaLinha]]
-
-### Cópia de Linhas (`UiEditorCopiaLinhas`)
-* [[Documento Copiado|UiEditorCopiaLinhas___DocumentoCopiado]]
-
 ---
 
 ## ⚙️ [95513_NKA_Pemel_Inox_ValidacoesGerais]
