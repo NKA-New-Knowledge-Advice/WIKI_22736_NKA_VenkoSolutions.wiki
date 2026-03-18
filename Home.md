@@ -21,7 +21,6 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 * [[Depois De Actualizar Processo|UIEditorStpPlaneamento___DepoisDeActualizarProcesso]]
 
 ### Ficha de Objetos (`UiFichaStpObjectos`)
-* [[Antes de Criar|UiFichaStpObjectos___AntesDeCriar]]
 * [[Depois de Gravar|UiFichaStpObjectos___DepoisDeGravar]]
 
 ---
