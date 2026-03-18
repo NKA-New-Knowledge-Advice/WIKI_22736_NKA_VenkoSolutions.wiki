@@ -28,10 +28,5 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 * [[Depois de Gravar|UiFichaStpObjectos___DepoisDeGravar]]
 
 ---
-
-## ⚙️ [95513_NKA_Pemel_Inox_ValidacoesGerais]
-* *(Conteúdo a detalhar conforme as necessidades da unidade Inox)*
-
----
 > [!TIP]
 > Utilize os links acima ou o menu lateral para consultar as regras de negócio aplicadas em cada evento do ERP.
