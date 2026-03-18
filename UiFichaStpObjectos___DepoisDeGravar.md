@@ -11,7 +11,6 @@ Garantir que os dados de localização e instalação do Objeto (Equipamento) se
     * Recolhe os campos: Morada, Morada2, CP, Localidade e CpLocalidade.
 3.  **Processamento e Formatação:**
     * **Concatenação:** Une a "Morada" e "Morada2" usando um separador `|`, removendo espaços vazios.
-    * **Tratamento de Dados:** Limpa caracteres residuais e prepara a string para evitar erros de sintaxe SQL (tratamento de aspas).
 4.  **Sincronização Automática (Update):**
     * O sistema executa uma atualização direta na tabela `STP_Objectos` para o registo atual, preenchendo:
         * **MoradaInst**: Morada formatada.
