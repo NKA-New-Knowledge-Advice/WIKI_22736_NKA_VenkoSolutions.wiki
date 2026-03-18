@@ -1,5 +1,3 @@
-# UiEditorStpPedidos — Depois de Gravar
-
 **Localização:** 22736_NKA_ValidacoesGeraisST / Ui / UiEditorStpPedidos.cs
 
 ### Objetivo
