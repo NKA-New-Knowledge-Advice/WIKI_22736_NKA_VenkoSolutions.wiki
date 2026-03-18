@@ -17,9 +17,6 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 ### Editor de Pedidos (`UiEditorStpPedidos`)
 * [[Depois De Gravar|UiEditorStpPedidos___DepoisDeGravar]]
 
-### Editor de Processos (`UiEditorStpProcessos`)
-* [[Tecla Pressionada|UiEditorStpProcessos___TeclaPressionada]]
-
 ### Editor de Planeamentos (`UIEditorStpPlaneamento`)
 * [[Depois De Actualizar Processo|UIEditorStpPlaneamento___DepoisDeActualizarProcesso]]
 
