@@ -1,40 +1,31 @@
-> [!WARNING]
-> **AVISO DE PRIVACIDADE:** Este repositório de documentação é **PÚBLICO**.
-> Caso pretenda alteração do nível de acesso, por favor reporta à **NKA**.
+[!WARNING]
+COMPILAÇÃO DA DLL: Qualquer alteração nos códigos abaixo requer a recompilação das respetivas DLLs de extensibilidade (95513_NKA_Pemel_STP.dll ou similares) e a sua atualização na pasta de instalação do ERP.
 
-# Manual de Extensibilidade 
+⚙️ [22736_NKA_ValidacoesGeraisST]
+Editor de Vendas (UiEditorVendas)
+[[Antes de Gravar|UiEditorVendas___AntesDeGravar]]
 
-Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui encontrará o detalhe funcional de cada componente desenvolvido.
+[[Validação de Linha|UiEditorVendas___ValidaLinha]]
 
----
+[[Artigo Identificado|UiEditorVendas___ArtigoIdentificado]]
 
-## ⚙️ [22736_NKA_ValidacoesGeraisST]
+[[Depois de Gravar|UiEditorVendas___DepoisDeGravar]]
 
-### Editor de Pedidos(`UiEditorStpPedidos`)
-* [[Depois De Gravar|UiEditorStpPedidos___DepoisDeGravar]]
+[[Tecla Pressionada|UiEditorVendas___TeclaPressionada]]
 
-### Ficha de Artigos (`UiFichaArtigos`)
-* [[Antes de Criar|UiFichaArtigos___AntesDeCriar]]
-* [[Antes de Gravar|UiFichaArtigos___AntesDeGravar]]
-* [[Tecla Pressionada (F3)|UiFichaArtigos___TeclaPressionada]]
+Editor de Pedidos (UiEditorStpPedidos)
+[[Depois De Gravar|UiEditorStpPedidos___DepoisDeGravar]]
 
-### Documentos Internos (`UiEditorInternos`)
-* [[Antes de Gravar|UiEditorInternos___AntesDeGravar]]
-* [[Validação de Linha|UiEditorInternos___ValidaLinha]]
+Editor de Processos (UiEditorStpProcessos)
+[[Tecla Pressionada|UiEditorStpProcessos___TeclaPressionada]]
 
-### Editor de Compras (`UiEditorCompras`)
-* [[Antes de Gravar|UiEditorCompras___AntesDeGravar]]
-* [[Depois de Gravar|UiEditorCompras___DepoisDeGravar]]
-* [[Validação de Linha|UiEditorCompras___ValidaLinha]]
+Editor de Planeamentos (UIEditorStpPlaneamento)
+[[Depois De Actualizar Processo|UIEditorStpPlaneamento___DepoisDeActualizarProcesso]]
 
-### Cópia de Linhas (`UiEditorCopiaLinhas`)
-* [[Documento Copiado|UiEditorCopiaLinhas___DocumentoCopiado]]
+Ficha de Objetos (UiFichaStpObjectos)
+[[Antes de Criar|UiFichaStpObjectos___AntesDeCriar]]
 
----
+[[Depois de Gravar|UiFichaStpObjectos___DepoisDeGravar]]
 
-## ⚙️ [95513_NKA_Pemel_Inox_ValidacoesGerais]
-* *(Conteúdo a detalhar conforme as necessidades da unidade Inox)*
-
----
-> [!TIP]
-> Utilize os links acima ou o menu lateral para consultar as regras de negócio aplicadas em cada evento do ERP.
+[!TIP]
+Utilize os links acima para consultar a lógica detalhada de cada evento. Esta documentação reflete as regras de negócio aplicadas na última versão da DLL.
